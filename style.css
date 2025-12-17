@@ -1,0 +1,159 @@
+.title{
+    background-image:url(https://fribourg.ch/wp-content/uploads/2024/05/Avenches.jpg);
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 6%;
+    padding-bottom: 5%;
+    text-align:center;
+    font-family:Courier;
+    color:rgb(229, 222, 251);
+    font-size:50px;
+    text-shadow: 2px 2px 5px black;
+    margin-top:5px;
+}
+.nav-buttons{
+    display: flex;
+    gap: 20px;
+    margin-left:39%;
+}
+.button1, .button2, .button3 {
+    font-family: Helvetica;
+    font-weight: bolder;
+    font-size: 18px;
+    color: #252922;
+    padding: 8px 15px;
+    border: 3px solid #252922;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    transition: background 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transform:translateY(-40px);
+}
+.button1:hover, .button2:hover, .button3:hover {
+    background-color: rgb(234, 229, 252);
+}
+.swbuttons{
+    display: flex;
+    gap: 40px;
+    margin-left:41%;
+}
+.swbutton1{
+    font-family: Helvetica;
+    font-weight: bolder;
+    font-size: 15px;
+    color: #252922;
+    padding: 8px 35px;
+    border: 3px solid #252922;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    transition: background 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+.swbutton2{
+    font-family: Helvetica;
+    font-weight: bolder;
+    font-size: 15px;
+    color: #252922;
+    padding: 8px 10px;
+    border: 3px solid #252922;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    transition: background 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+.swbutton1:hover, .swbutton2:hover{
+    background-color: rgb(209, 255, 214);
+}
+.lines {
+    border: 2px solid black;
+    background-color: rgb(229, 222, 251);
+    background-size:cover;
+    margin-right:30%;
+    margin-left:30%;
+}
+.swImg1{
+    width:25%;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+}
+.swImg2{
+    width:33%;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+    transform:translateX(5%);
+}
+.swImg3{
+    width:23%;
+}
+.yap1{
+    font-family: Courier;
+    font-size:20px;
+    margin-left:27%;
+    margin-right:27%;
+    text-align: center;
+}
+.Label{
+    text-align:center;
+    font-family:'Courier New', Courier, monospace;
+}
+.contacts{
+    text-align:center;
+    font-family:helvetica;
+    font-size:40px;
+}
+.email{
+    text-align:center;
+    font-family:helvetica;
+}
+.row{
+    display: flex;
+    gap: 15px;
+    align-content: center;
+    justify-content:center;
+
+}
+.emailRow{
+    display: flex;
+    gap: 10px;
+    margin-left:42%;
+}
+.emailInput{
+    margin-top:10px;
+    margin-bottom:10px;
+}
+.subscribe{
+    border:1px solid black;
+    background-color: rgb(214, 214, 214);
+    border-radius: 5px;
+    padding:4px;
+    margin-left:48%;
+    color:black;
+}
+.contactRow{
+    display: flex;
+    gap: 30px;
+    margin-left:46%;
+}
+.linkedin,.insta{
+    width:50px;
+}
+.footer{
+    text-align: center;
+    color:rgb(160, 160, 160);
+}
+.video{
+    width:56.25%;
+    height:47.8%;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+}
